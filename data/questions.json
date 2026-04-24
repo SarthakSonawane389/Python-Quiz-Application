@@ -1,0 +1,122 @@
+[
+  {
+    "question": "Which loop is best when the number of iterations is known?",
+    "options": ["while loop", "for loop", "do-while loop", "infinite loop"],
+    "answer": "for loop",
+    "difficulty": "easy"
+  },
+  {
+    "question": "Which keyword is used to exit a loop in Python?",
+    "options": ["exit", "break", "stop", "end"],
+    "answer": "break",
+    "difficulty": "easy"
+  },
+  {
+    "question": "Which statement is used for decision making in Python?",
+    "options": ["loop", "if", "def", "class"],
+    "answer": "if",
+    "difficulty": "easy"
+  },
+  {
+    "question": "What will 'lambda x: x*2' return?",
+    "options": ["A function", "An integer", "An error", "A string"],
+    "answer": "A function",
+    "difficulty": "medium"
+  },
+  {
+    "question": "Which data structure does not allow duplicate elements?",
+    "options": ["list", "tuple", "set", "dictionary"],
+    "answer": "set",
+    "difficulty": "easy"
+  },
+  {
+    "question": "Which data structure stores key-value pairs?",
+    "options": ["list", "set", "tuple", "dictionary"],
+    "answer": "dictionary",
+    "difficulty": "easy"
+  },
+  {
+    "question": "Which method is used to add an element to a list?",
+    "options": ["add()", "append()", "insert()", "push()"],
+    "answer": "append()",
+    "difficulty": "easy"
+  },
+  {
+    "question": "Which module is used for regular expressions in Python?",
+    "options": ["regex", "re", "pyregex", "exp"],
+    "answer": "re",
+    "difficulty": "medium"
+  },
+  {
+    "question": "What does the regex '\\d' represent?",
+    "options": ["digit", "character", "whitespace", "symbol"],
+    "answer": "digit",
+    "difficulty": "medium"
+  },
+  {
+    "question": "Which keyword is used to handle exceptions?",
+    "options": ["catch", "try", "handle", "error"],
+    "answer": "try",
+    "difficulty": "easy"
+  },
+  {
+    "question": "Which file mode is used to read a file?",
+    "options": ["w", "r", "a", "x"],
+    "answer": "r",
+    "difficulty": "easy"
+  },
+  {
+    "question": "Which keyword is used to define a class in Python?",
+    "options": ["def", "class", "object", "struct"],
+    "answer": "class",
+    "difficulty": "easy"
+  },
+  {
+    "question": "Which concept allows one class to inherit properties of another?",
+    "options": ["encapsulation", "polymorphism", "inheritance", "abstraction"],
+    "answer": "inheritance",
+    "difficulty": "medium"
+  },
+  {
+    "question": "Which library is mainly used for numerical computations?",
+    "options": ["Pandas", "Matplotlib", "NumPy", "Seaborn"],
+    "answer": "NumPy",
+    "difficulty": "medium"
+  },
+  {
+    "question": "Which library is used for data manipulation and analysis?",
+    "options": ["NumPy", "Pandas", "Matplotlib", "Tkinter"],
+    "answer": "Pandas",
+    "difficulty": "easy"
+  },
+  {
+    "question": "Which library is used for data visualization?",
+    "options": ["NumPy", "Pandas", "Matplotlib", "SciPy"],
+    "answer": "Matplotlib",
+    "difficulty": "easy"
+  },
+  {
+    "question": "Which function is used to read a CSV file in Pandas?",
+    "options": ["read_csv()", "open_csv()", "load_csv()", "get_csv()"],
+    "answer": "read_csv()",
+    "difficulty": "medium"
+  },
+  {
+    "question": "What will happen if exception is not handled?",
+    "options": ["Program runs normally", "Program crashes", "Ignored automatically", "None"],
+    "answer": "Program crashes",
+    "difficulty": "medium"
+  },
+  {
+    "question": "Which of the following is immutable?",
+    "options": ["list", "set", "dictionary", "tuple"],
+    "answer": "tuple",
+    "difficulty": "medium"
+  },
+  {
+    "question": "Which function is used to create a NumPy array?",
+    "options": ["array()", "list()", "numpy()", "create()"],
+    "answer": "array()",
+    "difficulty": "hard"
+  }
+]
